@@ -1,9 +1,22 @@
 # nitodeco/tap
 
-Homebrew formulae for [gdshine](https://github.com/nitodeco/gdshine), a fast linter and formatter for Godot's shading language.
+Homebrew formulae for [nitodeco](https://github.com/nitodeco) projects.
+
+## Usage
 
 ```bash
-brew install nitodeco/tap/gdshine
+brew tap nitodeco/tap
+brew install <formula>
 ```
 
-Formulae are updated automatically when gdshine is released.
+Or install a formula directly:
+
+```bash
+brew install nitodeco/tap/<formula>
+```
+
+## Formulae
+
+| Formula | Description |
+| --- | --- |
+| [`gdshine`](https://github.com/nitodeco/gdshine) | Fast linter and formatter for Godot's shading language |
